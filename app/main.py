@@ -63,3 +63,6 @@ class CoreService:
     def add(self, a, b):
 
         return self.library.gexro_add(a, b)
+
+def Adde():
+    print("Someething changes")
